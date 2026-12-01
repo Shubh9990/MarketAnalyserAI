@@ -193,3 +193,4 @@ Logs are written to `backend/logs/<date>.log`.
 ---
 
 *MarketAnalyserAI provides information only, not financial advice.*
+

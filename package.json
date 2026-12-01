@@ -1,0 +1,15 @@
+{
+  "name": "marketanalyserai",
+  "version": "2.0.0",
+  "private": true,
+  "description": "MarketAnalyserAI - React.js frontend + FastAPI backend",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "dev:backend": "cd backend && python run.py",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently -n backend,frontend -c green,cyan \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

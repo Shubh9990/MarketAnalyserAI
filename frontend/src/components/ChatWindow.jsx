@@ -13,7 +13,14 @@ export default function ChatWindow({ messages }) {
   return (
     <div className="chat-window">
       <div className="messages">
-        {messages.map((m) => <Message key={m.id} message={m} />)}
+        {messages.map((m, i) => (
+          <Message
+            key={m.id}
+            message={m}
+            // the user's question this answer replies to (used as the PDF report's request)
+            question={m.role === 'assistant' && messages[i - 1]?.role === 'user' ? messages[i - 1].content : ''}
+          />
+        ))}
         <div ref={bottomRef} />
       </div>
     </div>
